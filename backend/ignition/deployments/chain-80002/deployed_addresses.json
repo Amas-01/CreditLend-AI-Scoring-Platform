@@ -1,0 +1,5 @@
+{
+  "CreditLendModule#MockUSDC": "0xaD43c543751cE69a869A6F32e5F36633492BF443",
+  "CreditLendModule#OnChainCreditScorerSimple": "0x8A0A3cDd08Cec51bB8Ea3544414BFa47C3971D1D",
+  "CreditLendModule#CreditLend": "0xF59307818AD31c808828E0b55781a383C017b68b"
+}
