@@ -1,4 +1,4 @@
-# Polygon Lending Protocol
+# CreditLend Lending Protocol
 
 End-to-end undercollateralized lending protocol on Polygon with:
 - On-chain credit scoring (signals → score computed on-chain)
